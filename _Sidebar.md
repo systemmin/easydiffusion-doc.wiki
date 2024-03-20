@@ -1,3 +1,7 @@
+# 欢迎来到 Easy Diffusion 维基!
+
+https://github.com/easydiffusion/easydiffusion/wiki
+
 ## 基础
 *  [安装](https://github.com/easydiffusion/easydiffusion#installation)
 *  [如何使用](./如何使用)
