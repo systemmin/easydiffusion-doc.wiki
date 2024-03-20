@@ -12,3 +12,23 @@ https://github.com/easydiffusion/easydiffusion/wiki
 *  [页面选项说明](./页面选项说明)
 *  [常见错误以及解决方案](./常见错误以及解决方案)
 
+## 进阶
+*  [自定义模型](./自定义模型)
+*  [提示语法](./提示语法)
+*  [用户界面插件](./用户界面插件)
+*  [嵌入](./嵌入)
+*  [LoRA](./LoRA)
+*  [SDXL](./SDXL)
+*  [ControlNet](./ControlNet)
+*  [无缝平铺](./无缝平铺)
+*  [xFormers](./xFormers)
+*  [测试渠道](./测试渠道)
+
+## 高级
+*  [多个 GPU 上运行](./多个 GPU 上运行)
+*  [合并模型](./合并模型)
+*  [自定义修饰语](./自定义修饰语)
+*  [配置设置](./配置设置)
+
+## 其他
+* [ Stable Diffusion 相关术语](https://theally.notion.site/The-Definitive-Stable-Diffusion-Glossary-1d1e6d15059c41e6a6b4306b4ecd9df9)
