@@ -25,7 +25,7 @@ https://github.com/easydiffusion/easydiffusion/wiki
 *  [测试渠道](./测试渠道)
 
 ## 高级
-*  [多个 GPU 上运行](./多个 GPU 上运行)
+*  [多个GPU上运行](./多个GPU上运行)
 *  [合并模型](./合并模型)
 *  [自定义修饰语](./自定义修饰语)
 *  [配置设置](./配置设置)
