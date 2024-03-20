@@ -1,6 +1,6 @@
-**[xFormers](https://github.com/facebookresearch/xformers)**可以加快图像生成速度（几乎快两倍）并使用更少的 GPU 内存。它被广泛使用并且工作得很好，但与您之前生成的图像相比，它有时会生成不同的图像（对于相同的提示+设置）。
+[**xFormers**](https://github.com/facebookresearch/xformers)可以加快图像生成速度（几乎快两倍）并使用更少的 GPU 内存。它被广泛使用并且工作得很好，但与您之前生成的图像相比，它有时会生成不同的图像（对于相同的提示+设置）。
 
-**重要的！！**xFormers 仅适用于配备 NVIDIA GPU 的 PC。它在纯 CPU 计算机或 M1/M2 Mac 上没有用。
+**重要的！！** xFormers 仅适用于配备 NVIDIA GPU 的 PC。它在纯 CPU 计算机或 M1/M2 Mac 上没有用。
 
 # 安装 xFormers
 
