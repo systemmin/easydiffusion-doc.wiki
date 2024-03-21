@@ -28,3 +28,4 @@
 
 ## 其他
 * [ Stable Diffusion 相关术语](https://theally.notion.site/The-Definitive-Stable-Diffusion-Glossary-1d1e6d15059c41e6a6b4306b4ecd9df9)
+* [SD术语中文版](./术语)
